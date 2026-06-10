@@ -1,0 +1,316 @@
+{
+  "users": [
+    {
+      "email": "CasaDESapori@pizzas.com",
+      "senha": "1234"
+    }
+  ],
+  "produtos": [
+    {
+      "nome": "Pepperoni",
+      "categorias": [
+        "pizza"
+      ],
+      "descricao": "Pepperoni artesanal, queijo premium e massa crocante. Sabor marcante em cada fatia.",
+      "imagens": [
+        "card_pepperoni.png"
+      ],
+      "id": "pz01",
+      "preco": 84.99,
+      "peso": null
+    },
+    {
+      "nome": "Brigadeiro",
+      "categorias": [
+        "pizza"
+      ],
+      "descricao": "Brigadeiro cremoso, base crocante e toque especial de granulado. Doçura e charme que encantam a cada mordida.",
+      "imagens": [
+        "card_brigadeiro.png"
+      ],
+      "id": "pz02",
+      "preco": 40,
+      "peso": null
+    },
+    {
+      "nome": "Sensação",
+      "categorias": [
+        "pizza"
+      ],
+      "descricao": "Chocolate meio amargo rico, base crocante e M&M's selecionados. Delicadeza e sabor em cada fatia.",
+      "imagens": [
+        "card_sensacao.png"
+      ],
+      "id": "pz03",
+      "preco": 60,
+      "peso": null
+    },
+    {
+      "nome": "Quatro queijos",
+      "categorias": [
+        "pizza"
+      ],
+      "descricao": "Queijos selecionados, cremosos e equilibrados sobre massa crocante. Sofisticação a cada fatia.",
+      "imagens": [
+        "card_quatro_queijos.png"
+      ],
+      "id": "pz04",
+      "preco": 89.99,
+      "peso": null
+    },
+    {
+      "nome": "Frango",
+      "categorias": [
+        "pizza"
+      ],
+      "descricao": "Queijos selecionados, cremosos e equilibrados sobre massa crocante. Sofisticação a cada fatia.",
+      "imagens": [
+        "card_frango.png"
+      ],
+      "id": "pz05",
+      "preco": 60,
+      "peso": null
+    },
+    {
+      "nome": "Chocolate com M&M's",
+      "categorias": [
+        "pizza"
+      ],
+      "descricao": "Chocolate meio amargo intenso, base crocante e M&M’s especiais. Elegância e sabor em cada pedaço.",
+      "imagens": [
+        "card_choc_mms.png"
+      ],
+      "id": "pz06",
+      "preco": 59.99,
+      "peso": null
+    },
+    {
+      "nome": "Rosé",
+      "descricao": "O molho rosé é uma mistura de maionese e ketchup (geralmente 2:1), de cor rosa e sabor versátil.",
+      "preco": 10.99,
+      "categorias": [
+        "molhos"
+      ],
+      "imagens": [
+        "1765903842315.png"
+      ],
+      "id": "uYbQYYp"
+    },
+    {
+      "nome": "Ragù alla Bolognese",
+      "descricao": "O Ragù alla Bolognese é um molho clássico italiano originário de Bolonha, caracterizado por ser um ensopado de carne cozido lentamente",
+      "preco": 11.99,
+      "categorias": [
+        "molhos"
+      ],
+      "imagens": [
+        "1765903881084.png"
+      ],
+      "id": "5Ic2OMm"
+    },
+    {
+      "nome": "Pomodoro",
+      "descricao": "O molho pomodoro é um molho de tomate italiano clássico, simples e saboroso, feito com tomates maduros",
+      "preco": 12.99,
+      "categorias": [
+        "molhos"
+      ],
+      "imagens": [
+        "1765903911907.png"
+      ],
+      "id": "TsNDCui"
+    },
+    {
+      "nome": "Pesto alla Genovese",
+      "descricao": "O Pesto alla Genovese é um molho italiano tradicional da Ligúria, conhecido por sua cor verde intensa e sabor aromático",
+      "preco": 13.99,
+      "categorias": [
+        "molhos"
+      ],
+      "imagens": [
+        "1765903951617.png"
+      ],
+      "id": "x_ljpqK"
+    },
+    {
+      "nome": "Putanesca",
+      "descricao": "O molho Putanesca é um molho de tomate italiano, rápido de fazer e com sabor marcante, originário de Nápoles",
+      "preco": 14.99,
+      "categorias": [
+        "molhos"
+      ],
+      "imagens": [
+        "1765903989138.png"
+      ],
+      "id": "9MTeSP_"
+    },
+    {
+      "nome": "Béchamel",
+      "descricao": "O molho Béchamel (ou molho branco) é um dos molhos base da culinária francesa, conhecido pela sua textura cremosa e cor clara",
+      "preco": 15.99,
+      "categorias": [
+        "molhos"
+      ],
+      "imagens": [
+        "1765904027554.png"
+      ],
+      "id": "PaqNoqE"
+    },
+    {
+      "nome": "Bolonhesa ",
+      "descricao": "Camadas de massa fresca combinadas com bolonhesa artesanal e uma mistura cremosa de quatro queijos, gratinada até ficar irresistível.",
+      "preco": 20.99,
+      "categorias": [
+        "lasanhas"
+      ],
+      "imagens": [
+        "1765905823777.png"
+      ],
+      "id": "fgI7yLp"
+    },
+    {
+      "nome": " Legumes frescos",
+      "descricao": "Lasanha de Legumes Frescos: Uma experiência leve e deliciosa. Preparada com legumes selecionados, suas camadas cremosas garantem sabor natural e prazer sem culpa.",
+      "preco": 21.99,
+      "categorias": [
+        "lasanhas"
+      ],
+      "imagens": [
+        "1765905879753.png"
+      ],
+      "id": "Erde1F9"
+    },
+    {
+      "nome": "Espinafre com ratatouille",
+      "descricao": "Fusão Perfeita: Espinafre cremoso e a riqueza do Ratatouille. Uma deliciosa união das cozinhas francesa e italiana em camadas surpreendentes.",
+      "preco": 22.99,
+      "categorias": [
+        "lasanhas"
+      ],
+      "imagens": [
+        "1765905933107.jpg"
+      ],
+      "id": "fi2Jf-f"
+    },
+    {
+      "nome": "Vegetariana",
+      "descricao": "Lasanha Vegetariana: Reinterpretação deliciosa e saudável do clássico. Repleta de vegetais frescos, oferece camadas cremosas e sabor surpreendente.",
+      "preco": 23.99,
+      "categorias": [
+        "lasanhas"
+      ],
+      "imagens": [
+        "1765906146698.png"
+      ],
+      "id": "MR1C9pX"
+    },
+    {
+      "nome": "Brócolis",
+      "descricao": "Conforto Cremoso: Lasanha recheada com brócolis frescos e delicioso creme de queijos. Um prato clássico, reconfortante e cheio de sabor.\n",
+      "preco": 24.99,
+      "categorias": [
+        "lasanhas"
+      ],
+      "imagens": [
+        "1765906216813.png"
+      ],
+      "id": "9xlFA9Z"
+    },
+    {
+      "nome": "Frango",
+      "descricao": "O Clássico que Amamos: Lasanha recheada com suculento frango desfiado, molho cremoso e queijo gratinado. Sabor familiar e irresistível!",
+      "preco": 25.99,
+      "categorias": [
+        "lasanhas"
+      ],
+      "imagens": [
+        "1765906283358.png"
+      ],
+      "id": "kA9ns1z"
+    },
+    {
+      "nome": "Tábua de queijos ",
+      "descricao": "Queijos cuidadosamente curados, apresentados em um mosaico de sabores e texturas inigualáveis.",
+      "preco": 30.99,
+      "categorias": [
+        "queijos"
+      ],
+      "imagens": [
+        "1765906585096.jpg"
+      ],
+      "id": "xd0laSa"
+    },
+    {
+      "nome": "Tábua de queijos ",
+      "descricao": "Nossa tábua de queijos e charcutaria foi montada para ser a combinação ideal, elevando o sabor da sua bebida e celebrando o momento.",
+      "preco": 31.99,
+      "categorias": [
+        "queijos"
+      ],
+      "imagens": [
+        "1765906667704.jpg"
+      ],
+      "id": "lciUTDV"
+    },
+    {
+      "nome": "Tábua de queijos ",
+      "descricao": "Uma experiência de sabor em cada fatia. Queijos e texturas cuidadosamente selecionados para um percurso delicioso e surpreendente.",
+      "preco": 32.99,
+      "categorias": [
+        "queijos"
+      ],
+      "imagens": [
+        "1765906733980.jpg"
+      ],
+      "id": "5quV8PL"
+    },
+    {
+      "nome": "Tábua de queijos ",
+      "descricao": "Uma experiência de sabor em cada fatia. Queijos e texturas cuidadosamente selecionados para um percurso delicioso e surpreendente.",
+      "preco": 33.99,
+      "categorias": [
+        "queijos"
+      ],
+      "imagens": [
+        "1765906842378.jpg"
+      ],
+      "id": "-5fBm6X"
+    },
+    {
+      "nome": "Tábua de queijos ",
+      "descricao": "Uma tábua que exalta a tradição. Sabores artesanais e frescos que contam uma história em cada mordida. Pura autenticidade.",
+      "preco": 34.99,
+      "categorias": [
+        "queijos"
+      ],
+      "imagens": [
+        "1765906936631.jpg"
+      ],
+      "id": "yANwTmJ"
+    },
+    {
+      "nome": "Tábua de queijos ",
+      "descricao": "Celebre o Encontro! Tábua farta, feita para celebrar e compartilhar os melhores momentos. Seleção completa de queijos, embutidos e frutas.",
+      "preco": 35.99,
+      "categorias": [
+        "queijos"
+      ],
+      "imagens": [
+        "1765907009922.jpg"
+      ],
+      "id": "xTT6fvO"
+    },
+    {
+      "nome": "Camarão picante",
+      "descricao": "Uma mini pizza Margherita ou uma torta rústica com recheio de tomates cereja, queijo mussarela fresco (ou mussarela de búfala) e folhas de manjericão fresco.",
+      "preco": 40.99,
+      "categorias": [
+        "massas"
+      ],
+      "imagens": [
+        "1765907667387.jpg"
+      ],
+      "id": "dLrhgK5"
+    }
+  ]
+}
